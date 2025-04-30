@@ -93,6 +93,17 @@ layout: compress
 > * 하위 폴더 안 테스트용 파일 생성 : basic-syntax.md, hyphothesis-testing.md, linear-regression.md
 
 ```
+configs.yml (주의사항: url, baseurl, title 바로 아래 설정)
+collections:
+  practice:
+    output: true 
+```
+* _practice/python.md (statistics, machinelearning 모두 practice 하위 폴더들에 적용)
+> * layout: practice-category 적용 목적
+
+* _practice/python/basic-syntax.md (다른 하위 폴더 내 하위 콘텐츠들에도 모두 적용)
+> * layout: practice-post 적용 목적
+```
 _practice
     python.md
     statistics.md

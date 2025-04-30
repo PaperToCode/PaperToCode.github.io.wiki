@@ -12,7 +12,9 @@ Dicrectory Structure
 
 _layouts/
 └── pracitce.html
+
 └── pracitcce-category.html (practice page: slug 설정)
+
 └── pracitce-post.html (practice 하위 폴더들 : parent 설정)
 
 _practice/
@@ -27,7 +29,5 @@ _practice/
 		└── linear-regression.md (테스트용 예제파일)
 
 └── python.md
-
 └── statistics.md
-
 └── machinelearning.md
